@@ -40,7 +40,7 @@ int main(int argc, char **argv)
     SDL_bool listen = SDL_FALSE;
     int i = 1;
 
-    state = SDLTest_CommonCreateState(argv, SDL_INIT_VIDEO);
+    state = SDLTest_CommonCreateState(argv, 0);
     if (!state) {
         SDL_LogError(SDL_LOG_CATEGORY_APPLICATION, "SDLTest_CommonCreateState failed: %s\n", SDL_GetError());
         return 1;
@@ -58,6 +58,7 @@ int main(int argc, char **argv)
             if (SDL_strcmp("--listen", argv[i]) == 0) {
                 listen = SDL_TRUE;
                 consumed = 1;
+                state->flags |= SDL_INIT_VIDEO;
             }
         }
         if (consumed <= 0) {
