@@ -1428,6 +1428,9 @@ SDL2Compat_InitOnStartupInternal(void)
     SDL3_SetHint("SDL_VIDEO_SYNC_WINDOW_OPERATIONS", "1");
     SDL3_SetHint("SDL_VIDEO_X11_EXTERNAL_WINDOW_INPUT", "0");
 
+    // SDL2 never displayed the macOS press and hold accent menu
+    SDL3_SetHint("SDL_MAC_PRESS_AND_HOLD", "0");
+
 #if !defined(SDL_PLATFORM_ANDROID) && !defined(SDL_PLATFORM_IOS)
     /* SDL2 treated pen events as mouse events on desktop platforms */
     SDL3_SetHint("SDL_PEN_TOUCH_EVENTS", "0");
