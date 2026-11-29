@@ -1398,6 +1398,13 @@ SDL2Compat_InitLogPrefixes(void)
     SDL3_SetLogPriorityPrefix(SDL_LOG_PRIORITY_CRITICAL, "CRITICAL: ");
 }
 
+/* Set at the lowest priority so hints the app set before SDL_Init() take precedence */
+static void
+SDL2Compat_SetDefaultHint(const char *name, const char *value)
+{
+    SDL3_SetHintWithPriority(name, value, SDL_HINT_DEFAULT);
+}
+
 /* init stuff we want to do after SDL3 is loaded but before the app has access to it. */
 /* !!! FIXME: move this function closer to SDL_InitSubSystem */
 static bool
@@ -1423,27 +1430,27 @@ SDL2Compat_InitOnStartupInternal(void)
         goto fail;
     }
 
-    SDL3_SetHint("SDL_WINDOWS_DPI_AWARENESS", "unaware");
-    SDL3_SetHint("SDL_BORDERLESS_WINDOWED_STYLE", "0");
-    SDL3_SetHint("SDL_VIDEO_SYNC_WINDOW_OPERATIONS", "1");
-    SDL3_SetHint("SDL_VIDEO_X11_EXTERNAL_WINDOW_INPUT", "0");
+    SDL2Compat_SetDefaultHint("SDL_WINDOWS_DPI_AWARENESS", "unaware");
+    SDL2Compat_SetDefaultHint("SDL_BORDERLESS_WINDOWED_STYLE", "0");
+    SDL2Compat_SetDefaultHint("SDL_VIDEO_SYNC_WINDOW_OPERATIONS", "1");
+    SDL2Compat_SetDefaultHint("SDL_VIDEO_X11_EXTERNAL_WINDOW_INPUT", "0");
 
     // SDL2 never displayed the macOS press and hold accent menu
-    SDL3_SetHint("SDL_MAC_PRESS_AND_HOLD", "0");
+    SDL2Compat_SetDefaultHint("SDL_MAC_PRESS_AND_HOLD", "0");
 
 #if !defined(SDL_PLATFORM_ANDROID) && !defined(SDL_PLATFORM_IOS)
     /* SDL2 treated pen events as mouse events on desktop platforms */
-    SDL3_SetHint("SDL_PEN_TOUCH_EVENTS", "0");
+    SDL2Compat_SetDefaultHint("SDL_PEN_TOUCH_EVENTS", "0");
 #endif
 
     /* Emulate integer mouse coordinates */
-    SDL3_SetHint("SDL_MOUSE_INTEGER_MODE", "1");
+    SDL2Compat_SetDefaultHint("SDL_MOUSE_INTEGER_MODE", "1");
 
     // Pretend Wayland doesn't have fractional scaling by default.
     // This is more compatible with applications that have only been tested under X11 without high DPI support.
     // For apps that support high DPI on Wayland, add a SDL_HINT_VIDEO_WAYLAND_SCALE_TO_DISPLAY=0 quirk for them.
     // Full discussion is here: https://github.com/libsdl-org/SDL/issues/12158
-    SDL3_SetHint(SDL_HINT_VIDEO_WAYLAND_SCALE_TO_DISPLAY, "1");
+    SDL2Compat_SetDefaultHint(SDL_HINT_VIDEO_WAYLAND_SCALE_TO_DISPLAY, "1");
 
     SDL3_AddHintCallback("SDL2_EVENT_LOGGING", SDL2_EventLoggingChanged, NULL);
 
