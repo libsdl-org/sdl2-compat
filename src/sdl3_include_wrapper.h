@@ -1361,6 +1361,8 @@
 #define SDL_SetRenderLogicalPresentationRect IGNORE_THIS_VERSION_OF_SDL_SetRenderLogicalPresentationRect
 #define SDL_IsGooglePlayOnPC IGNORE_THIS_VERSION_OF_SDL_IsGooglePlayOnPC
 #define SDL_SetWindowMousePassthrough IGNORE_THIS_VERSION_OF_SDL_SetWindowMousePassthrough
+#define SDL_WGPU_CreateSurface IGNORE_THIS_VERSION_OF_SDL_WGPU_CreateSurface
+#define SDL_WGPU_DestroySurface IGNORE_THIS_VERSION_OF_SDL_WGPU_DestroySurface
 
 
 #define SDL_FUNCTION_POINTER_IS_VOID_POINTER 1
@@ -6697,6 +6699,14 @@
 
 #ifdef SDL_SetWindowMousePassthrough
 #undef SDL_SetWindowMousePassthrough
+#endif
+
+#ifdef SDL_WGPU_CreateSurface
+#undef SDL_WGPU_CreateSurface
+#endif
+
+#ifdef SDL_WGPU_DestroySurface
+#undef SDL_WGPU_DestroySurface
 #endif
 
 
