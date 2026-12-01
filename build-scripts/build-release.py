@@ -668,7 +668,27 @@ class Releaser:
             dmg_in.unlink(missing_ok=True)
         build_xcconfig = self.release_info["dmg"].get("build-xcconfig")
         if build_xcconfig:
-            shutil.copy(self.root / build_xcconfig, xcode_project.parent / "build.xcconfig")
+            if build_xcconfig.endswith(".in"):
+                (xcode_project.parent / "build.xcconfig").write_bytes(configure_file(self.root / build_xcconfig, context=self.get_context()))
+            else:
+                shutil.copy(self.root / build_xcconfig, xcode_project.parent / "build.xcconfig")
+
+        for dep, depinfo in self.release_info["dmg"].get("dependencies", {}).items():
+            copy_map = depinfo.get("copy")
+            if not copy_map:
+                continue
+            dep_dmg = self.deps_path / glob.glob(depinfo["artifact"], root_dir=self.deps_path)[0]
+            with tempfile.TemporaryDirectory() as mount_point:
+                self.executer.run(["hdiutil", "attach", "-nobrowse", "-readonly", "-mountpoint", mount_point, dep_dmg])
+                try:
+                    for src, dst in copy_map.items():
+                        dst_path = self.root / dst
+                        logger.info("Copy %s from %s to %s", src, dep_dmg.name, dst_path)
+                        shutil.rmtree(dst_path, ignore_errors=True)
+                        dst_path.parent.mkdir(parents=True, exist_ok=True)
+                        self.executer.run(["ditto", Path(mount_point) / src, dst_path])
+                finally:
+                    self.executer.run(["hdiutil", "detach", mount_point])
 
         xcode_scheme = self.release_info["dmg"].get("scheme")
         xcode_target = self.release_info["dmg"].get("target")
@@ -1483,7 +1503,7 @@ def main(argv=None) -> int:
     if "download" in args.actions:
         releaser.download_dependencies()
 
-    if set(args.actions).intersection({"msvc", "mingw", "android"}):
+    if set(args.actions).intersection({"msvc", "mingw", "android", "dmg"}):
         print("Verifying presence of dependencies (run 'download' action to download) ...")
         releaser.verify_dependencies()
         print("... done")

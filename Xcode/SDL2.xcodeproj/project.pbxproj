@@ -1,0 +1,725 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		1F14B63DEE462EA9CABC1C06 /* SDL2.dmg */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 6E1393ACBD4C470B3AD566D5 /* Build configuration list for PBXAggregateTarget "SDL2.dmg" */;
+			buildPhases = (
+				1AB64099CFA54EBE95521039 /* Create DMG */,
+			);
+			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
+			);
+			name = SDL2.dmg;
+			productName = SDL2.dmg;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		02141EFD26A1F353BA613599 /* SDL_config_android.h in Headers */ = {isa = PBXBuildFile; fileRef = 4484C4B3FCC07236EF836BE0 /* SDL_config_android.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		03D179C1858275C3DB6940B4 /* SDL_touch.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C08D846CE8E117C0EF9014E /* SDL_touch.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		050FBE0040F9917388A4B86D /* SDL_bits.h in Headers */ = {isa = PBXBuildFile; fileRef = 30ADFD7A85FE18A4C79D3895 /* SDL_bits.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		05E18B4911328F7E960D63EC /* SDL_opengles2_gl2.h in Headers */ = {isa = PBXBuildFile; fileRef = 3C6FF50D9568574E53B0135E /* SDL_opengles2_gl2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		077C829201CE50C3016C2F74 /* SDL_opengles.h in Headers */ = {isa = PBXBuildFile; fileRef = 086B3700F35857D87EF8EEE0 /* SDL_opengles.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0DC6DD423DA034204A54AC29 /* SDL_gamecontroller.h in Headers */ = {isa = PBXBuildFile; fileRef = F435711DC1A29A8BF2B62CC2 /* SDL_gamecontroller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0EFE450B1608911B8AB80C71 /* SDL_test_compare.h in Headers */ = {isa = PBXBuildFile; fileRef = 4AD1EE48744F65152160A296 /* SDL_test_compare.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1029595B931D85AB77F77129 /* SDL_metal.h in Headers */ = {isa = PBXBuildFile; fileRef = 71DFE3343C1ADCBF18B34ACA /* SDL_metal.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		13266B42D8A4999A6064126B /* SDL_vulkan.h in Headers */ = {isa = PBXBuildFile; fileRef = 7A39299825202A3A8E8B4A41 /* SDL_vulkan.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		169237C0EAAAE8A3EC185DEB /* SDL_opengl.h in Headers */ = {isa = PBXBuildFile; fileRef = B274150204CA96830CB0E72B /* SDL_opengl.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		18F6BB7C1B10EC772EC5F965 /* SDL_render.h in Headers */ = {isa = PBXBuildFile; fileRef = 514D62DF66042A1DD3D19C38 /* SDL_render.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1E925351E53F59820AE5683B /* SDL_test_crc32.h in Headers */ = {isa = PBXBuildFile; fileRef = 0BD42D7FD87D5B8DEF5DAD54 /* SDL_test_crc32.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1FDB78410E1B2179A2ACB994 /* SDL_messagebox.h in Headers */ = {isa = PBXBuildFile; fileRef = 2E2ED7AE8B0FBE5D826E7136 /* SDL_messagebox.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2503C5CDA103E0C55CF7027E /* SDL_test_random.h in Headers */ = {isa = PBXBuildFile; fileRef = 3E50A1396ED21EFA0E6980F0 /* SDL_test_random.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		28115BB54F7B90EF90124F45 /* sdl2_compat.c in Sources */ = {isa = PBXBuildFile; fileRef = B34711310AA289BC6690C940 /* sdl2_compat.c */; };
+		28FF2B1D828AD1F61B2FC597 /* SDL_audio.h in Headers */ = {isa = PBXBuildFile; fileRef = 1BC055E89B43B85D2EFDF506 /* SDL_audio.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2A159518BC161B2AF4F66BA0 /* SDL_clipboard.h in Headers */ = {isa = PBXBuildFile; fileRef = 3C1351E69A9A15EB30FC17CA /* SDL_clipboard.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2A3C4554C033E49CEEB9F9B2 /* sdl2_compat_objc.m in Sources */ = {isa = PBXBuildFile; fileRef = 81016A6F6FF1A8C8586C30F3 /* sdl2_compat_objc.m */; };
+		2AB9D0330C6257D5CB657FD1 /* SDL_test_md5.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D48393ED9303929B4561486 /* SDL_test_md5.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2E33F2E583D462BB66A85C11 /* SDL_config_iphoneos.h in Headers */ = {isa = PBXBuildFile; fileRef = 39D29E961CE539F9058CEA75 /* SDL_config_iphoneos.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		31CDE0396E96E2FFB973986E /* SDL_joystick.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C1F58EAB8C07432FEB7B4E4 /* SDL_joystick.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		32010DE1D18827D5E9008023 /* SDL_name.h in Headers */ = {isa = PBXBuildFile; fileRef = 2A34D29EE302DA79FD92904A /* SDL_name.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		32DCD21043413601E7734BD5 /* SDL_mouse.h in Headers */ = {isa = PBXBuildFile; fileRef = FA9022FB7A98927853D0EDD9 /* SDL_mouse.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3348943D220BD192CA792CAA /* close_code.h in Headers */ = {isa = PBXBuildFile; fileRef = 662F7AFF468E358B0320C3AF /* close_code.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		336FFE9D58B835BEB7359196 /* SDL_pixels.h in Headers */ = {isa = PBXBuildFile; fileRef = F21207829C31E28D6CB1451C /* SDL_pixels.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		340507110A48831A640A812E /* SDL_types.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F1072CFD6B226872758EC6E /* SDL_types.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		437D1B8481BAAE8412DFA3DF /* SDL_test_harness.h in Headers */ = {isa = PBXBuildFile; fileRef = 86F815EC639B14D2ECAEACB9 /* SDL_test_harness.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		442FBB80591CDB05E92D6992 /* SDL_cpuinfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 28BE71BBDD3C34DCA4FB8139 /* SDL_cpuinfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		45927BCED2620BD7E3890DF0 /* macOS/SDL3.framework in Embed SDL3 */ = {isa = PBXBuildFile; fileRef = 9007FA4AAE429EEAFCC838C0 /* macOS/SDL3.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		516292FC6097474F34FB8E16 /* SDL_power.h in Headers */ = {isa = PBXBuildFile; fileRef = D34CA65F815B2EA26B69B3FA /* SDL_power.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		55046C2CD59392B1EADD1A66 /* SDL_platform.h in Headers */ = {isa = PBXBuildFile; fileRef = 16E2DCC1AFBD4D41F5586169 /* SDL_platform.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		56AE24EFCBC18186E29291CF /* SDL_main.h in Headers */ = {isa = PBXBuildFile; fileRef = 2E101709AD2883FB3E3794F9 /* SDL_main.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		59FAE79775697E9AF3042980 /* SDL_guid.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C7D460F3D00D9C25ECA0B20 /* SDL_guid.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5B8C580571F8BC1D89D086E8 /* SDL_events.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CBA4ABADF7514C0C6ED8F8D /* SDL_events.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5CB42813265D64803CE3404D /* SDL_filesystem.h in Headers */ = {isa = PBXBuildFile; fileRef = EDA0531AE25CA86BB1E10B9B /* SDL_filesystem.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5E799E30BB53B097CACDF7E7 /* SDL_config_winrt.h in Headers */ = {isa = PBXBuildFile; fileRef = 3701B8FF4189390B52F4542B /* SDL_config_winrt.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		61B49EAEDF066F5DCF42971E /* SDL_log.h in Headers */ = {isa = PBXBuildFile; fileRef = 404A534EA496F9A333FD9A00 /* SDL_log.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		64A73036539965E0AEF0DA0B /* SDL_test_common.h in Headers */ = {isa = PBXBuildFile; fileRef = 78A882ADA327F1BDE9665E6D /* SDL_test_common.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6A51D91EF371C908FD9CF0F8 /* SDL_test_images.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F696B5A084A9CAB506B6F05 /* SDL_test_images.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6E386CD79337F753ED639894 /* SDL_config_wingdk.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C417D85183A89F25B9DE1E8 /* SDL_config_wingdk.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6E909ECF83AFA07D817B101D /* SDL_config_minimal.h in Headers */ = {isa = PBXBuildFile; fileRef = 906E03AA1332B18DEFD8597D /* SDL_config_minimal.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6F1BD0097DF1E85FC0240141 /* SDL_error.h in Headers */ = {isa = PBXBuildFile; fileRef = C6E5C301A152131CEC8D9681 /* SDL_error.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7591B5C6A79162980242615E /* SDL_thread.h in Headers */ = {isa = PBXBuildFile; fileRef = 5AB90B34671AA498051DB9E1 /* SDL_thread.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		76F5DFBDF37566E07FA61314 /* SDL.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B71F9303226933E24B89D0C /* SDL.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7BBE8F429DE7A64B687D3C9F /* SDL_misc.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E57205870EDD2F7C9AA2B24 /* SDL_misc.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7EA9589369D4CC36E7F9A25A /* SDL_test.h in Headers */ = {isa = PBXBuildFile; fileRef = B1554461C945F352F2AB4A61 /* SDL_test.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		88CE41BF0CC521310153003E /* SDL_egl.h in Headers */ = {isa = PBXBuildFile; fileRef = C029D22BC1093F5082EDAA20 /* SDL_egl.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		903F4D022744315B3B327A4C /* SDL_opengl_glext.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F8DFFF59D5D9EE8A3363C1B /* SDL_opengl_glext.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9B21AE3CFB925B87FCA85228 /* SDL_hidapi.h in Headers */ = {isa = PBXBuildFile; fileRef = 8F2C8C314EB4F0747BAC584B /* SDL_hidapi.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9BF3D6BD107F916245F44674 /* SDL_config_macosx.h in Headers */ = {isa = PBXBuildFile; fileRef = 52977D4C89AE2B1E3A847DE7 /* SDL_config_macosx.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9EE918295E52438173731D10 /* SDL_hints.h in Headers */ = {isa = PBXBuildFile; fileRef = 37A3DF82803943AB18E4A19C /* SDL_hints.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A8EAE86015E4E87045445D79 /* SDL_dynapi.c in Sources */ = {isa = PBXBuildFile; fileRef = 0306A948FDBCC41D530C6B57 /* SDL_dynapi.c */; };
+		AC4BCD5069CEF39F01D79C24 /* SDL_test_log.h in Headers */ = {isa = PBXBuildFile; fileRef = 859D12DAB25ACE31998FAA99 /* SDL_test_log.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0967FCF52D867A3D62C9A9D /* SDL_sensor.h in Headers */ = {isa = PBXBuildFile; fileRef = EBFD572A22718D1191C99B24 /* SDL_sensor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0FFAD71BD446537BD4E54B0 /* SDL_syswm.h in Headers */ = {isa = PBXBuildFile; fileRef = C46B70722721805F80A37AAC /* SDL_syswm.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B1B0088C69484D201A2EF6F8 /* SDL_locale.h in Headers */ = {isa = PBXBuildFile; fileRef = 55F36514EB975D71598E8E3F /* SDL_locale.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B2CC4685A75A5F6D3D050E7C /* SDL_version.h in Headers */ = {isa = PBXBuildFile; fileRef = 3F74AA4C97F13BFA6F6B8394 /* SDL_version.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B381B0AC21CA21986BD4AC08 /* SDL_copying.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CDAF024777C633E578C33D8 /* SDL_copying.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B6D83BB6EC7A74645E887AD7 /* SDL_config_windows.h in Headers */ = {isa = PBXBuildFile; fileRef = 78721DF37696D4D4138E39D0 /* SDL_config_windows.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B7E18620A4DCDA6EBF66165B /* SDL_surface.h in Headers */ = {isa = PBXBuildFile; fileRef = 861FC8E28A745CD136A31241 /* SDL_surface.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BAA542CC9D362570AB8BE424 /* SDL_gesture.h in Headers */ = {isa = PBXBuildFile; fileRef = 09C72E559F056EEE472FF916 /* SDL_gesture.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BBEAAD608F1E3873864CB942 /* SDL_assert.h in Headers */ = {isa = PBXBuildFile; fileRef = AB85031AE69040B0A989A2DD /* SDL_assert.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BC6BBFE2FFADED7493121409 /* SDL_config_xbox.h in Headers */ = {isa = PBXBuildFile; fileRef = 2A1005007C4262D1C858B9E2 /* SDL_config_xbox.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BDCC0D8FD8FBC22FBBC05FE1 /* SDL_opengles2_gl2platform.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CF80533FA2EF042D83D0599 /* SDL_opengles2_gl2platform.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C007F9E559768EAA64A4DDDE /* SDL_opengles2.h in Headers */ = {isa = PBXBuildFile; fileRef = 19B309233EB2941FB9AD1A9B /* SDL_opengles2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C091C9BF99D8CFD327DDCCA0 /* SDL_endian.h in Headers */ = {isa = PBXBuildFile; fileRef = 64087C1BDDF7298589BA5809 /* SDL_endian.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C0A404F6ED6A80ED8F4F8692 /* SDL_test_memory.h in Headers */ = {isa = PBXBuildFile; fileRef = C20EA4AF4E205BFE36E5D701 /* SDL_test_memory.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C191272B7F35BF68C03D0C2D /* SDL_mutex.h in Headers */ = {isa = PBXBuildFile; fileRef = 40C17EE2F003B7CF86F29DE1 /* SDL_mutex.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C323324767F4282FD1F27155 /* SDL_atomic.h in Headers */ = {isa = PBXBuildFile; fileRef = 3AE0FD24FE982860C7652B26 /* SDL_atomic.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C3321A71ECF9B85F0C4E95C3 /* SDL_opengles2_gl2ext.h in Headers */ = {isa = PBXBuildFile; fileRef = 124E787DBEEFDA753021B2DA /* SDL_opengles2_gl2ext.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C4F0C79E989B1CD8DDE633D9 /* SDL_config_emscripten.h in Headers */ = {isa = PBXBuildFile; fileRef = CE88EDFEB28B6D9D1DE3E08C /* SDL_config_emscripten.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C5E26C1E3BB7B7A47A81B9CF /* SDL_haptic.h in Headers */ = {isa = PBXBuildFile; fileRef = 7AB20953E53A2B17DEE45D0F /* SDL_haptic.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C6F1F879232594CCB0EA337D /* SDL_config_pandora.h in Headers */ = {isa = PBXBuildFile; fileRef = 1209B66B40A052C65BE330C9 /* SDL_config_pandora.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CED09C997AA561ABC490530A /* SDL_blendmode.h in Headers */ = {isa = PBXBuildFile; fileRef = B7B763FD42BC621862B364E0 /* SDL_blendmode.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D29E85224CDDF578645B3BFB /* SDL_loadso.h in Headers */ = {isa = PBXBuildFile; fileRef = 68CC396ACADC080EAFE5F410 /* SDL_loadso.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D346A1A4A7B989D045C056F3 /* SDL_scancode.h in Headers */ = {isa = PBXBuildFile; fileRef = EAACF4E8112AF254F143AC63 /* SDL_scancode.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D3CD9657EDFD65DC7B785C2F /* SDL_config_os2.h in Headers */ = {isa = PBXBuildFile; fileRef = C3CC82C6A555AEE2081BC0F7 /* SDL_config_os2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D5EEEA4227B70BB36EF43E05 /* SDL_opengles2_khrplatform.h in Headers */ = {isa = PBXBuildFile; fileRef = BC59146E0ED04A219280914D /* SDL_opengles2_khrplatform.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D7E04AC331A491374DB03698 /* SDL_stdinc.h in Headers */ = {isa = PBXBuildFile; fileRef = 75651F7E82B96048C0599C1E /* SDL_stdinc.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DA1527CC9E0BF5A1770C5D79 /* SDL_quit.h in Headers */ = {isa = PBXBuildFile; fileRef = 204CC4240CBF5D60DED83D47 /* SDL_quit.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DF3F6055784D60EF53E4F960 /* SDL_shape.h in Headers */ = {isa = PBXBuildFile; fileRef = 3C43CFC9AF772879306444DF /* SDL_shape.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E0A3A12F8C679AD64FC00261 /* SDL_keyboard.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BEF3946D1AC1F38385E48F0 /* SDL_keyboard.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E0F7B820D40C9B44AC25E743 /* begin_code.h in Headers */ = {isa = PBXBuildFile; fileRef = E5400575A84A4CB25049C27A /* begin_code.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E6DD368AD921FB4FCB3A06D4 /* SDL_keycode.h in Headers */ = {isa = PBXBuildFile; fileRef = 42E1D318A7A1B253181705BB /* SDL_keycode.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E8C22D2F5721A31E8FE2299A /* SDL_rwops.h in Headers */ = {isa = PBXBuildFile; fileRef = 47E1FF01A2AD8A13E4E1015B /* SDL_rwops.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ECBF7C440821E91E3004195E /* SDL_system.h in Headers */ = {isa = PBXBuildFile; fileRef = 7A0C9C657E9F952E9BC64E9F /* SDL_system.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F34AFBF3A2EA06E8AEE54A72 /* SDL_video.h in Headers */ = {isa = PBXBuildFile; fileRef = 662A4DAA86CFB9F66BC58578 /* SDL_video.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F4CB56F2F19F651006B90229 /* SDL_revision.h in Headers */ = {isa = PBXBuildFile; fileRef = FA1F0C68EC909EC674608114 /* SDL_revision.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F5C175416E4AF0912A58B3BF /* SDL_rect.h in Headers */ = {isa = PBXBuildFile; fileRef = DB1C1CB33F15F49EA767AF53 /* SDL_rect.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F8564C544F3D6B94C4C9BD22 /* SDL_test_fuzzer.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F9CB0C6197D2A53A762BD90 /* SDL_test_fuzzer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F8A16E4D27ADFA2091316B0F /* SDL_config_ngage.h in Headers */ = {isa = PBXBuildFile; fileRef = FB1AD037E3E38A00B618C161 /* SDL_config_ngage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F96352089D3D0F227FC8C62E /* SDL_test_assert.h in Headers */ = {isa = PBXBuildFile; fileRef = E4DC563DB522E0489438A393 /* SDL_test_assert.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F9F5E8694F6DE667D74486F1 /* SDL_timer.h in Headers */ = {isa = PBXBuildFile; fileRef = 3CB9F829B11985943876F026 /* SDL_timer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F9FDAA960229887C896CC034 /* SDL_test_font.h in Headers */ = {isa = PBXBuildFile; fileRef = EB5F5771539DD567B75141FB /* SDL_test_font.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FA7A4BC536279B91070462CB /* SDL_config.h in Headers */ = {isa = PBXBuildFile; fileRef = 547DE049EF3C00CC79F45263 /* SDL_config.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 53D0FDFBC50CCBDCB7FC0CBB;
+			remoteInfo = SDL2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BEF0EEBC1963F170734283B7 /* Embed SDL3 */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				45927BCED2620BD7E3890DF0 /* macOS/SDL3.framework in Embed SDL3 */,
+			);
+			name = "Embed SDL3";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0306A948FDBCC41D530C6B57 /* SDL_dynapi.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = SDL_dynapi.c; path = ../src/dynapi/SDL_dynapi.c; sourceTree = "<group>"; };
+		086B3700F35857D87EF8EEE0 /* SDL_opengles.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengles.h; path = ../include/SDL2/SDL_opengles.h; sourceTree = "<group>"; };
+		09C72E559F056EEE472FF916 /* SDL_gesture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_gesture.h; path = ../include/SDL2/SDL_gesture.h; sourceTree = "<group>"; };
+		0BD42D7FD87D5B8DEF5DAD54 /* SDL_test_crc32.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_crc32.h; path = ../include/SDL2/SDL_test_crc32.h; sourceTree = "<group>"; };
+		0E57205870EDD2F7C9AA2B24 /* SDL_misc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_misc.h; path = ../include/SDL2/SDL_misc.h; sourceTree = "<group>"; };
+		1209B66B40A052C65BE330C9 /* SDL_config_pandora.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_pandora.h; path = ../include/SDL2/SDL_config_pandora.h; sourceTree = "<group>"; };
+		124E787DBEEFDA753021B2DA /* SDL_opengles2_gl2ext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengles2_gl2ext.h; path = ../include/SDL2/SDL_opengles2_gl2ext.h; sourceTree = "<group>"; };
+		13EBF53C97796A7B6D8673EB /* Info-Framework.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info-Framework.plist"; sourceTree = "<group>"; };
+		16E2DCC1AFBD4D41F5586169 /* SDL_platform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_platform.h; path = ../include/SDL2/SDL_platform.h; sourceTree = "<group>"; };
+		19B309233EB2941FB9AD1A9B /* SDL_opengles2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengles2.h; path = ../include/SDL2/SDL_opengles2.h; sourceTree = "<group>"; };
+		1BC055E89B43B85D2EFDF506 /* SDL_audio.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_audio.h; path = ../include/SDL2/SDL_audio.h; sourceTree = "<group>"; };
+		1F1072CFD6B226872758EC6E /* SDL_types.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_types.h; path = ../include/SDL2/SDL_types.h; sourceTree = "<group>"; };
+		1F8DFFF59D5D9EE8A3363C1B /* SDL_opengl_glext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengl_glext.h; path = ../include/SDL2/SDL_opengl_glext.h; sourceTree = "<group>"; };
+		2029A639DD8022543C17416B /* SDL2.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SDL2.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		204CC4240CBF5D60DED83D47 /* SDL_quit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_quit.h; path = ../include/SDL2/SDL_quit.h; sourceTree = "<group>"; };
+		28BE71BBDD3C34DCA4FB8139 /* SDL_cpuinfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_cpuinfo.h; path = ../include/SDL2/SDL_cpuinfo.h; sourceTree = "<group>"; };
+		2A1005007C4262D1C858B9E2 /* SDL_config_xbox.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_xbox.h; path = ../include/SDL2/SDL_config_xbox.h; sourceTree = "<group>"; };
+		2A34D29EE302DA79FD92904A /* SDL_name.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_name.h; path = ../include/SDL2/SDL_name.h; sourceTree = "<group>"; };
+		2C417D85183A89F25B9DE1E8 /* SDL_config_wingdk.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_wingdk.h; path = ../include/SDL2/SDL_config_wingdk.h; sourceTree = "<group>"; };
+		2CBA4ABADF7514C0C6ED8F8D /* SDL_events.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_events.h; path = ../include/SDL2/SDL_events.h; sourceTree = "<group>"; };
+		2E101709AD2883FB3E3794F9 /* SDL_main.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_main.h; path = ../include/SDL2/SDL_main.h; sourceTree = "<group>"; };
+		2E2ED7AE8B0FBE5D826E7136 /* SDL_messagebox.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_messagebox.h; path = ../include/SDL2/SDL_messagebox.h; sourceTree = "<group>"; };
+		30ADFD7A85FE18A4C79D3895 /* SDL_bits.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_bits.h; path = ../include/SDL2/SDL_bits.h; sourceTree = "<group>"; };
+		3701B8FF4189390B52F4542B /* SDL_config_winrt.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_winrt.h; path = ../include/SDL2/SDL_config_winrt.h; sourceTree = "<group>"; };
+		37A3DF82803943AB18E4A19C /* SDL_hints.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_hints.h; path = ../include/SDL2/SDL_hints.h; sourceTree = "<group>"; };
+		39D29E961CE539F9058CEA75 /* SDL_config_iphoneos.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_iphoneos.h; path = ../include/SDL2/SDL_config_iphoneos.h; sourceTree = "<group>"; };
+		3AE0FD24FE982860C7652B26 /* SDL_atomic.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_atomic.h; path = ../include/SDL2/SDL_atomic.h; sourceTree = "<group>"; };
+		3BEF3946D1AC1F38385E48F0 /* SDL_keyboard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_keyboard.h; path = ../include/SDL2/SDL_keyboard.h; sourceTree = "<group>"; };
+		3C1351E69A9A15EB30FC17CA /* SDL_clipboard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_clipboard.h; path = ../include/SDL2/SDL_clipboard.h; sourceTree = "<group>"; };
+		3C43CFC9AF772879306444DF /* SDL_shape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_shape.h; path = ../include/SDL2/SDL_shape.h; sourceTree = "<group>"; };
+		3C6FF50D9568574E53B0135E /* SDL_opengles2_gl2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengles2_gl2.h; path = ../include/SDL2/SDL_opengles2_gl2.h; sourceTree = "<group>"; };
+		3CB9F829B11985943876F026 /* SDL_timer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_timer.h; path = ../include/SDL2/SDL_timer.h; sourceTree = "<group>"; };
+		3E50A1396ED21EFA0E6980F0 /* SDL_test_random.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_random.h; path = ../include/SDL2/SDL_test_random.h; sourceTree = "<group>"; };
+		3F74AA4C97F13BFA6F6B8394 /* SDL_version.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_version.h; path = ../include/SDL2/SDL_version.h; sourceTree = "<group>"; };
+		404A534EA496F9A333FD9A00 /* SDL_log.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_log.h; path = ../include/SDL2/SDL_log.h; sourceTree = "<group>"; };
+		40C17EE2F003B7CF86F29DE1 /* SDL_mutex.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_mutex.h; path = ../include/SDL2/SDL_mutex.h; sourceTree = "<group>"; };
+		42E1D318A7A1B253181705BB /* SDL_keycode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_keycode.h; path = ../include/SDL2/SDL_keycode.h; sourceTree = "<group>"; };
+		4484C4B3FCC07236EF836BE0 /* SDL_config_android.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_android.h; path = ../include/SDL2/SDL_config_android.h; sourceTree = "<group>"; };
+		47E1FF01A2AD8A13E4E1015B /* SDL_rwops.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_rwops.h; path = ../include/SDL2/SDL_rwops.h; sourceTree = "<group>"; };
+		4AD1EE48744F65152160A296 /* SDL_test_compare.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_compare.h; path = ../include/SDL2/SDL_test_compare.h; sourceTree = "<group>"; };
+		4B71F9303226933E24B89D0C /* SDL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL.h; path = ../include/SDL2/SDL.h; sourceTree = "<group>"; };
+		4CDAF024777C633E578C33D8 /* SDL_copying.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_copying.h; path = ../include/SDL2/SDL_copying.h; sourceTree = "<group>"; };
+		4CF80533FA2EF042D83D0599 /* SDL_opengles2_gl2platform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengles2_gl2platform.h; path = ../include/SDL2/SDL_opengles2_gl2platform.h; sourceTree = "<group>"; };
+		4D48393ED9303929B4561486 /* SDL_test_md5.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_md5.h; path = ../include/SDL2/SDL_test_md5.h; sourceTree = "<group>"; };
+		514D62DF66042A1DD3D19C38 /* SDL_render.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_render.h; path = ../include/SDL2/SDL_render.h; sourceTree = "<group>"; };
+		52977D4C89AE2B1E3A847DE7 /* SDL_config_macosx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_macosx.h; path = ../include/SDL2/SDL_config_macosx.h; sourceTree = "<group>"; };
+		547DE049EF3C00CC79F45263 /* SDL_config.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config.h; path = ../include/SDL2/SDL_config.h; sourceTree = "<group>"; };
+		55F36514EB975D71598E8E3F /* SDL_locale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_locale.h; path = ../include/SDL2/SDL_locale.h; sourceTree = "<group>"; };
+		5AB90B34671AA498051DB9E1 /* SDL_thread.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_thread.h; path = ../include/SDL2/SDL_thread.h; sourceTree = "<group>"; };
+		64087C1BDDF7298589BA5809 /* SDL_endian.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_endian.h; path = ../include/SDL2/SDL_endian.h; sourceTree = "<group>"; };
+		662A4DAA86CFB9F66BC58578 /* SDL_video.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_video.h; path = ../include/SDL2/SDL_video.h; sourceTree = "<group>"; };
+		662F7AFF468E358B0320C3AF /* close_code.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = close_code.h; path = ../include/SDL2/close_code.h; sourceTree = "<group>"; };
+		68CC396ACADC080EAFE5F410 /* SDL_loadso.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_loadso.h; path = ../include/SDL2/SDL_loadso.h; sourceTree = "<group>"; };
+		71DFE3343C1ADCBF18B34ACA /* SDL_metal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_metal.h; path = ../include/SDL2/SDL_metal.h; sourceTree = "<group>"; };
+		75651F7E82B96048C0599C1E /* SDL_stdinc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_stdinc.h; path = ../include/SDL2/SDL_stdinc.h; sourceTree = "<group>"; };
+		78721DF37696D4D4138E39D0 /* SDL_config_windows.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_windows.h; path = ../include/SDL2/SDL_config_windows.h; sourceTree = "<group>"; };
+		78A882ADA327F1BDE9665E6D /* SDL_test_common.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_common.h; path = ../include/SDL2/SDL_test_common.h; sourceTree = "<group>"; };
+		7A0C9C657E9F952E9BC64E9F /* SDL_system.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_system.h; path = ../include/SDL2/SDL_system.h; sourceTree = "<group>"; };
+		7A39299825202A3A8E8B4A41 /* SDL_vulkan.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_vulkan.h; path = ../include/SDL2/SDL_vulkan.h; sourceTree = "<group>"; };
+		7AB20953E53A2B17DEE45D0F /* SDL_haptic.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_haptic.h; path = ../include/SDL2/SDL_haptic.h; sourceTree = "<group>"; };
+		7F696B5A084A9CAB506B6F05 /* SDL_test_images.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_images.h; path = ../include/SDL2/SDL_test_images.h; sourceTree = "<group>"; };
+		7F9CB0C6197D2A53A762BD90 /* SDL_test_fuzzer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_fuzzer.h; path = ../include/SDL2/SDL_test_fuzzer.h; sourceTree = "<group>"; };
+		81016A6F6FF1A8C8586C30F3 /* sdl2_compat_objc.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = sdl2_compat_objc.m; path = ../src/sdl2_compat_objc.m; sourceTree = "<group>"; };
+		859D12DAB25ACE31998FAA99 /* SDL_test_log.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_log.h; path = ../include/SDL2/SDL_test_log.h; sourceTree = "<group>"; };
+		861FC8E28A745CD136A31241 /* SDL_surface.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_surface.h; path = ../include/SDL2/SDL_surface.h; sourceTree = "<group>"; };
+		86F815EC639B14D2ECAEACB9 /* SDL_test_harness.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_harness.h; path = ../include/SDL2/SDL_test_harness.h; sourceTree = "<group>"; };
+		8C08D846CE8E117C0EF9014E /* SDL_touch.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_touch.h; path = ../include/SDL2/SDL_touch.h; sourceTree = "<group>"; };
+		8F2C8C314EB4F0747BAC584B /* SDL_hidapi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_hidapi.h; path = ../include/SDL2/SDL_hidapi.h; sourceTree = "<group>"; };
+		9007FA4AAE429EEAFCC838C0 /* macOS/SDL3.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = macOS/SDL3.framework; sourceTree = "<group>"; };
+		906E03AA1332B18DEFD8597D /* SDL_config_minimal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_minimal.h; path = ../include/SDL2/SDL_config_minimal.h; sourceTree = "<group>"; };
+		9C1F58EAB8C07432FEB7B4E4 /* SDL_joystick.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_joystick.h; path = ../include/SDL2/SDL_joystick.h; sourceTree = "<group>"; };
+		9C7D460F3D00D9C25ECA0B20 /* SDL_guid.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_guid.h; path = ../include/SDL2/SDL_guid.h; sourceTree = "<group>"; };
+		AB85031AE69040B0A989A2DD /* SDL_assert.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_assert.h; path = ../include/SDL2/SDL_assert.h; sourceTree = "<group>"; };
+		B1554461C945F352F2AB4A61 /* SDL_test.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test.h; path = ../include/SDL2/SDL_test.h; sourceTree = "<group>"; };
+		B274150204CA96830CB0E72B /* SDL_opengl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengl.h; path = ../include/SDL2/SDL_opengl.h; sourceTree = "<group>"; };
+		B34711310AA289BC6690C940 /* sdl2_compat.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = sdl2_compat.c; path = ../src/sdl2_compat.c; sourceTree = "<group>"; };
+		B7B763FD42BC621862B364E0 /* SDL_blendmode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_blendmode.h; path = ../include/SDL2/SDL_blendmode.h; sourceTree = "<group>"; };
+		BC59146E0ED04A219280914D /* SDL_opengles2_khrplatform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_opengles2_khrplatform.h; path = ../include/SDL2/SDL_opengles2_khrplatform.h; sourceTree = "<group>"; };
+		C029D22BC1093F5082EDAA20 /* SDL_egl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_egl.h; path = ../include/SDL2/SDL_egl.h; sourceTree = "<group>"; };
+		C20EA4AF4E205BFE36E5D701 /* SDL_test_memory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_memory.h; path = ../include/SDL2/SDL_test_memory.h; sourceTree = "<group>"; };
+		C3CC82C6A555AEE2081BC0F7 /* SDL_config_os2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_os2.h; path = ../include/SDL2/SDL_config_os2.h; sourceTree = "<group>"; };
+		C46B70722721805F80A37AAC /* SDL_syswm.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_syswm.h; path = ../include/SDL2/SDL_syswm.h; sourceTree = "<group>"; };
+		C6E5C301A152131CEC8D9681 /* SDL_error.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_error.h; path = ../include/SDL2/SDL_error.h; sourceTree = "<group>"; };
+		CE88EDFEB28B6D9D1DE3E08C /* SDL_config_emscripten.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_emscripten.h; path = ../include/SDL2/SDL_config_emscripten.h; sourceTree = "<group>"; };
+		D1611FC297EF88A6D137AD74 /* config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = config.xcconfig; sourceTree = "<group>"; };
+		D34CA65F815B2EA26B69B3FA /* SDL_power.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_power.h; path = ../include/SDL2/SDL_power.h; sourceTree = "<group>"; };
+		DB1C1CB33F15F49EA767AF53 /* SDL_rect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_rect.h; path = ../include/SDL2/SDL_rect.h; sourceTree = "<group>"; };
+		E4DC563DB522E0489438A393 /* SDL_test_assert.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_assert.h; path = ../include/SDL2/SDL_test_assert.h; sourceTree = "<group>"; };
+		E5400575A84A4CB25049C27A /* begin_code.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = begin_code.h; path = ../include/SDL2/begin_code.h; sourceTree = "<group>"; };
+		EAACF4E8112AF254F143AC63 /* SDL_scancode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_scancode.h; path = ../include/SDL2/SDL_scancode.h; sourceTree = "<group>"; };
+		EB5F5771539DD567B75141FB /* SDL_test_font.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_test_font.h; path = ../include/SDL2/SDL_test_font.h; sourceTree = "<group>"; };
+		EBFD572A22718D1191C99B24 /* SDL_sensor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_sensor.h; path = ../include/SDL2/SDL_sensor.h; sourceTree = "<group>"; };
+		EDA0531AE25CA86BB1E10B9B /* SDL_filesystem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_filesystem.h; path = ../include/SDL2/SDL_filesystem.h; sourceTree = "<group>"; };
+		F21207829C31E28D6CB1451C /* SDL_pixels.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_pixels.h; path = ../include/SDL2/SDL_pixels.h; sourceTree = "<group>"; };
+		F435711DC1A29A8BF2B62CC2 /* SDL_gamecontroller.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_gamecontroller.h; path = ../include/SDL2/SDL_gamecontroller.h; sourceTree = "<group>"; };
+		FA1F0C68EC909EC674608114 /* SDL_revision.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_revision.h; path = ../include/SDL2/SDL_revision.h; sourceTree = "<group>"; };
+		FA9022FB7A98927853D0EDD9 /* SDL_mouse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_mouse.h; path = ../include/SDL2/SDL_mouse.h; sourceTree = "<group>"; };
+		FB1AD037E3E38A00B618C161 /* SDL_config_ngage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SDL_config_ngage.h; path = ../include/SDL2/SDL_config_ngage.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		070F258760FAB4E9EF0D9C2A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2029A639DD8022543C17416B /* SDL2.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2A9AECEC4C9F6370870EF1FA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B34711310AA289BC6690C940 /* sdl2_compat.c */,
+				0306A948FDBCC41D530C6B57 /* SDL_dynapi.c */,
+				81016A6F6FF1A8C8586C30F3 /* sdl2_compat_objc.m */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		4D0DAF750BA642F3CE947E1F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9007FA4AAE429EEAFCC838C0 /* macOS/SDL3.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A45C494344EA780B34B0A189 = {
+			isa = PBXGroup;
+			children = (
+				13EBF53C97796A7B6D8673EB /* Info-Framework.plist */,
+				D1611FC297EF88A6D137AD74 /* config.xcconfig */,
+				CAD8F35FA46FBB8C2ECA1D0B /* Public Headers */,
+				2A9AECEC4C9F6370870EF1FA /* Sources */,
+				4D0DAF750BA642F3CE947E1F /* Frameworks */,
+				070F258760FAB4E9EF0D9C2A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CAD8F35FA46FBB8C2ECA1D0B /* Public Headers */ = {
+			isa = PBXGroup;
+			children = (
+				4B71F9303226933E24B89D0C /* SDL.h */,
+				AB85031AE69040B0A989A2DD /* SDL_assert.h */,
+				3AE0FD24FE982860C7652B26 /* SDL_atomic.h */,
+				1BC055E89B43B85D2EFDF506 /* SDL_audio.h */,
+				30ADFD7A85FE18A4C79D3895 /* SDL_bits.h */,
+				B7B763FD42BC621862B364E0 /* SDL_blendmode.h */,
+				3C1351E69A9A15EB30FC17CA /* SDL_clipboard.h */,
+				547DE049EF3C00CC79F45263 /* SDL_config.h */,
+				4484C4B3FCC07236EF836BE0 /* SDL_config_android.h */,
+				CE88EDFEB28B6D9D1DE3E08C /* SDL_config_emscripten.h */,
+				39D29E961CE539F9058CEA75 /* SDL_config_iphoneos.h */,
+				52977D4C89AE2B1E3A847DE7 /* SDL_config_macosx.h */,
+				906E03AA1332B18DEFD8597D /* SDL_config_minimal.h */,
+				FB1AD037E3E38A00B618C161 /* SDL_config_ngage.h */,
+				C3CC82C6A555AEE2081BC0F7 /* SDL_config_os2.h */,
+				1209B66B40A052C65BE330C9 /* SDL_config_pandora.h */,
+				78721DF37696D4D4138E39D0 /* SDL_config_windows.h */,
+				2C417D85183A89F25B9DE1E8 /* SDL_config_wingdk.h */,
+				3701B8FF4189390B52F4542B /* SDL_config_winrt.h */,
+				2A1005007C4262D1C858B9E2 /* SDL_config_xbox.h */,
+				4CDAF024777C633E578C33D8 /* SDL_copying.h */,
+				28BE71BBDD3C34DCA4FB8139 /* SDL_cpuinfo.h */,
+				C029D22BC1093F5082EDAA20 /* SDL_egl.h */,
+				64087C1BDDF7298589BA5809 /* SDL_endian.h */,
+				C6E5C301A152131CEC8D9681 /* SDL_error.h */,
+				2CBA4ABADF7514C0C6ED8F8D /* SDL_events.h */,
+				EDA0531AE25CA86BB1E10B9B /* SDL_filesystem.h */,
+				F435711DC1A29A8BF2B62CC2 /* SDL_gamecontroller.h */,
+				09C72E559F056EEE472FF916 /* SDL_gesture.h */,
+				9C7D460F3D00D9C25ECA0B20 /* SDL_guid.h */,
+				7AB20953E53A2B17DEE45D0F /* SDL_haptic.h */,
+				8F2C8C314EB4F0747BAC584B /* SDL_hidapi.h */,
+				37A3DF82803943AB18E4A19C /* SDL_hints.h */,
+				9C1F58EAB8C07432FEB7B4E4 /* SDL_joystick.h */,
+				3BEF3946D1AC1F38385E48F0 /* SDL_keyboard.h */,
+				42E1D318A7A1B253181705BB /* SDL_keycode.h */,
+				68CC396ACADC080EAFE5F410 /* SDL_loadso.h */,
+				55F36514EB975D71598E8E3F /* SDL_locale.h */,
+				404A534EA496F9A333FD9A00 /* SDL_log.h */,
+				2E101709AD2883FB3E3794F9 /* SDL_main.h */,
+				2E2ED7AE8B0FBE5D826E7136 /* SDL_messagebox.h */,
+				71DFE3343C1ADCBF18B34ACA /* SDL_metal.h */,
+				0E57205870EDD2F7C9AA2B24 /* SDL_misc.h */,
+				FA9022FB7A98927853D0EDD9 /* SDL_mouse.h */,
+				40C17EE2F003B7CF86F29DE1 /* SDL_mutex.h */,
+				2A34D29EE302DA79FD92904A /* SDL_name.h */,
+				B274150204CA96830CB0E72B /* SDL_opengl.h */,
+				1F8DFFF59D5D9EE8A3363C1B /* SDL_opengl_glext.h */,
+				086B3700F35857D87EF8EEE0 /* SDL_opengles.h */,
+				19B309233EB2941FB9AD1A9B /* SDL_opengles2.h */,
+				3C6FF50D9568574E53B0135E /* SDL_opengles2_gl2.h */,
+				124E787DBEEFDA753021B2DA /* SDL_opengles2_gl2ext.h */,
+				4CF80533FA2EF042D83D0599 /* SDL_opengles2_gl2platform.h */,
+				BC59146E0ED04A219280914D /* SDL_opengles2_khrplatform.h */,
+				F21207829C31E28D6CB1451C /* SDL_pixels.h */,
+				16E2DCC1AFBD4D41F5586169 /* SDL_platform.h */,
+				D34CA65F815B2EA26B69B3FA /* SDL_power.h */,
+				204CC4240CBF5D60DED83D47 /* SDL_quit.h */,
+				DB1C1CB33F15F49EA767AF53 /* SDL_rect.h */,
+				514D62DF66042A1DD3D19C38 /* SDL_render.h */,
+				FA1F0C68EC909EC674608114 /* SDL_revision.h */,
+				47E1FF01A2AD8A13E4E1015B /* SDL_rwops.h */,
+				EAACF4E8112AF254F143AC63 /* SDL_scancode.h */,
+				EBFD572A22718D1191C99B24 /* SDL_sensor.h */,
+				3C43CFC9AF772879306444DF /* SDL_shape.h */,
+				75651F7E82B96048C0599C1E /* SDL_stdinc.h */,
+				861FC8E28A745CD136A31241 /* SDL_surface.h */,
+				7A0C9C657E9F952E9BC64E9F /* SDL_system.h */,
+				C46B70722721805F80A37AAC /* SDL_syswm.h */,
+				B1554461C945F352F2AB4A61 /* SDL_test.h */,
+				E4DC563DB522E0489438A393 /* SDL_test_assert.h */,
+				78A882ADA327F1BDE9665E6D /* SDL_test_common.h */,
+				4AD1EE48744F65152160A296 /* SDL_test_compare.h */,
+				0BD42D7FD87D5B8DEF5DAD54 /* SDL_test_crc32.h */,
+				EB5F5771539DD567B75141FB /* SDL_test_font.h */,
+				7F9CB0C6197D2A53A762BD90 /* SDL_test_fuzzer.h */,
+				86F815EC639B14D2ECAEACB9 /* SDL_test_harness.h */,
+				7F696B5A084A9CAB506B6F05 /* SDL_test_images.h */,
+				859D12DAB25ACE31998FAA99 /* SDL_test_log.h */,
+				4D48393ED9303929B4561486 /* SDL_test_md5.h */,
+				C20EA4AF4E205BFE36E5D701 /* SDL_test_memory.h */,
+				3E50A1396ED21EFA0E6980F0 /* SDL_test_random.h */,
+				5AB90B34671AA498051DB9E1 /* SDL_thread.h */,
+				3CB9F829B11985943876F026 /* SDL_timer.h */,
+				8C08D846CE8E117C0EF9014E /* SDL_touch.h */,
+				1F1072CFD6B226872758EC6E /* SDL_types.h */,
+				3F74AA4C97F13BFA6F6B8394 /* SDL_version.h */,
+				662A4DAA86CFB9F66BC58578 /* SDL_video.h */,
+				7A39299825202A3A8E8B4A41 /* SDL_vulkan.h */,
+				E5400575A84A4CB25049C27A /* begin_code.h */,
+				662F7AFF468E358B0320C3AF /* close_code.h */,
+			);
+			name = "Public Headers";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		B6763E41F8362A211F50C32B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76F5DFBDF37566E07FA61314 /* SDL.h in Headers */,
+				BBEAAD608F1E3873864CB942 /* SDL_assert.h in Headers */,
+				C323324767F4282FD1F27155 /* SDL_atomic.h in Headers */,
+				28FF2B1D828AD1F61B2FC597 /* SDL_audio.h in Headers */,
+				050FBE0040F9917388A4B86D /* SDL_bits.h in Headers */,
+				CED09C997AA561ABC490530A /* SDL_blendmode.h in Headers */,
+				2A159518BC161B2AF4F66BA0 /* SDL_clipboard.h in Headers */,
+				FA7A4BC536279B91070462CB /* SDL_config.h in Headers */,
+				02141EFD26A1F353BA613599 /* SDL_config_android.h in Headers */,
+				C4F0C79E989B1CD8DDE633D9 /* SDL_config_emscripten.h in Headers */,
+				2E33F2E583D462BB66A85C11 /* SDL_config_iphoneos.h in Headers */,
+				9BF3D6BD107F916245F44674 /* SDL_config_macosx.h in Headers */,
+				6E909ECF83AFA07D817B101D /* SDL_config_minimal.h in Headers */,
+				F8A16E4D27ADFA2091316B0F /* SDL_config_ngage.h in Headers */,
+				D3CD9657EDFD65DC7B785C2F /* SDL_config_os2.h in Headers */,
+				C6F1F879232594CCB0EA337D /* SDL_config_pandora.h in Headers */,
+				B6D83BB6EC7A74645E887AD7 /* SDL_config_windows.h in Headers */,
+				6E386CD79337F753ED639894 /* SDL_config_wingdk.h in Headers */,
+				5E799E30BB53B097CACDF7E7 /* SDL_config_winrt.h in Headers */,
+				BC6BBFE2FFADED7493121409 /* SDL_config_xbox.h in Headers */,
+				B381B0AC21CA21986BD4AC08 /* SDL_copying.h in Headers */,
+				442FBB80591CDB05E92D6992 /* SDL_cpuinfo.h in Headers */,
+				88CE41BF0CC521310153003E /* SDL_egl.h in Headers */,
+				C091C9BF99D8CFD327DDCCA0 /* SDL_endian.h in Headers */,
+				6F1BD0097DF1E85FC0240141 /* SDL_error.h in Headers */,
+				5B8C580571F8BC1D89D086E8 /* SDL_events.h in Headers */,
+				5CB42813265D64803CE3404D /* SDL_filesystem.h in Headers */,
+				0DC6DD423DA034204A54AC29 /* SDL_gamecontroller.h in Headers */,
+				BAA542CC9D362570AB8BE424 /* SDL_gesture.h in Headers */,
+				59FAE79775697E9AF3042980 /* SDL_guid.h in Headers */,
+				C5E26C1E3BB7B7A47A81B9CF /* SDL_haptic.h in Headers */,
+				9B21AE3CFB925B87FCA85228 /* SDL_hidapi.h in Headers */,
+				9EE918295E52438173731D10 /* SDL_hints.h in Headers */,
+				31CDE0396E96E2FFB973986E /* SDL_joystick.h in Headers */,
+				E0A3A12F8C679AD64FC00261 /* SDL_keyboard.h in Headers */,
+				E6DD368AD921FB4FCB3A06D4 /* SDL_keycode.h in Headers */,
+				D29E85224CDDF578645B3BFB /* SDL_loadso.h in Headers */,
+				B1B0088C69484D201A2EF6F8 /* SDL_locale.h in Headers */,
+				61B49EAEDF066F5DCF42971E /* SDL_log.h in Headers */,
+				56AE24EFCBC18186E29291CF /* SDL_main.h in Headers */,
+				1FDB78410E1B2179A2ACB994 /* SDL_messagebox.h in Headers */,
+				1029595B931D85AB77F77129 /* SDL_metal.h in Headers */,
+				7BBE8F429DE7A64B687D3C9F /* SDL_misc.h in Headers */,
+				32DCD21043413601E7734BD5 /* SDL_mouse.h in Headers */,
+				C191272B7F35BF68C03D0C2D /* SDL_mutex.h in Headers */,
+				32010DE1D18827D5E9008023 /* SDL_name.h in Headers */,
+				169237C0EAAAE8A3EC185DEB /* SDL_opengl.h in Headers */,
+				903F4D022744315B3B327A4C /* SDL_opengl_glext.h in Headers */,
+				077C829201CE50C3016C2F74 /* SDL_opengles.h in Headers */,
+				C007F9E559768EAA64A4DDDE /* SDL_opengles2.h in Headers */,
+				05E18B4911328F7E960D63EC /* SDL_opengles2_gl2.h in Headers */,
+				C3321A71ECF9B85F0C4E95C3 /* SDL_opengles2_gl2ext.h in Headers */,
+				BDCC0D8FD8FBC22FBBC05FE1 /* SDL_opengles2_gl2platform.h in Headers */,
+				D5EEEA4227B70BB36EF43E05 /* SDL_opengles2_khrplatform.h in Headers */,
+				336FFE9D58B835BEB7359196 /* SDL_pixels.h in Headers */,
+				55046C2CD59392B1EADD1A66 /* SDL_platform.h in Headers */,
+				516292FC6097474F34FB8E16 /* SDL_power.h in Headers */,
+				DA1527CC9E0BF5A1770C5D79 /* SDL_quit.h in Headers */,
+				F5C175416E4AF0912A58B3BF /* SDL_rect.h in Headers */,
+				18F6BB7C1B10EC772EC5F965 /* SDL_render.h in Headers */,
+				F4CB56F2F19F651006B90229 /* SDL_revision.h in Headers */,
+				E8C22D2F5721A31E8FE2299A /* SDL_rwops.h in Headers */,
+				D346A1A4A7B989D045C056F3 /* SDL_scancode.h in Headers */,
+				B0967FCF52D867A3D62C9A9D /* SDL_sensor.h in Headers */,
+				DF3F6055784D60EF53E4F960 /* SDL_shape.h in Headers */,
+				D7E04AC331A491374DB03698 /* SDL_stdinc.h in Headers */,
+				B7E18620A4DCDA6EBF66165B /* SDL_surface.h in Headers */,
+				ECBF7C440821E91E3004195E /* SDL_system.h in Headers */,
+				B0FFAD71BD446537BD4E54B0 /* SDL_syswm.h in Headers */,
+				7EA9589369D4CC36E7F9A25A /* SDL_test.h in Headers */,
+				F96352089D3D0F227FC8C62E /* SDL_test_assert.h in Headers */,
+				64A73036539965E0AEF0DA0B /* SDL_test_common.h in Headers */,
+				0EFE450B1608911B8AB80C71 /* SDL_test_compare.h in Headers */,
+				1E925351E53F59820AE5683B /* SDL_test_crc32.h in Headers */,
+				F9FDAA960229887C896CC034 /* SDL_test_font.h in Headers */,
+				F8564C544F3D6B94C4C9BD22 /* SDL_test_fuzzer.h in Headers */,
+				437D1B8481BAAE8412DFA3DF /* SDL_test_harness.h in Headers */,
+				6A51D91EF371C908FD9CF0F8 /* SDL_test_images.h in Headers */,
+				AC4BCD5069CEF39F01D79C24 /* SDL_test_log.h in Headers */,
+				2AB9D0330C6257D5CB657FD1 /* SDL_test_md5.h in Headers */,
+				C0A404F6ED6A80ED8F4F8692 /* SDL_test_memory.h in Headers */,
+				2503C5CDA103E0C55CF7027E /* SDL_test_random.h in Headers */,
+				7591B5C6A79162980242615E /* SDL_thread.h in Headers */,
+				F9F5E8694F6DE667D74486F1 /* SDL_timer.h in Headers */,
+				03D179C1858275C3DB6940B4 /* SDL_touch.h in Headers */,
+				340507110A48831A640A812E /* SDL_types.h in Headers */,
+				B2CC4685A75A5F6D3D050E7C /* SDL_version.h in Headers */,
+				F34AFBF3A2EA06E8AEE54A72 /* SDL_video.h in Headers */,
+				13266B42D8A4999A6064126B /* SDL_vulkan.h in Headers */,
+				E0F7B820D40C9B44AC25E743 /* begin_code.h in Headers */,
+				3348943D220BD192CA792CAA /* close_code.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		53D0FDFBC50CCBDCB7FC0CBB /* SDL2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFDADB7F3666EE08A5FC11DC /* Build configuration list for PBXNativeTarget "SDL2" */;
+			buildPhases = (
+				B6763E41F8362A211F50C32B /* Headers */,
+				784CA3C8E1D9BE59EC283813 /* Sources */,
+				BEF0EEBC1963F170734283B7 /* Embed SDL3 */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SDL2;
+			productName = SDL2;
+			productReference = 2029A639DD8022543C17416B /* SDL2.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4C311550922E7733CBA7A189 /* Build configuration list for PBXProject "SDL2" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A45C494344EA780B34B0A189;
+			productRefGroup = 070F258760FAB4E9EF0D9C2A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				53D0FDFBC50CCBDCB7FC0CBB /* SDL2 */,
+				1F14B63DEE462EA9CABC1C06 /* SDL2.dmg */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1AB64099CFA54EBE95521039 /* Create DMG */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Create DMG";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -ex\n\n# Sign the framework, including the embedded SDL3.framework\nif [ \"$SDL_CODESIGN_IDENTITY\" != \"\" ]; then\n    codesign --force --sign \"$SDL_CODESIGN_IDENTITY\" \"$TARGET_BUILD_DIR/SDL2.framework/Versions/A/Frameworks/SDL3.framework/Versions/A\"\n    codesign --force --sign \"$SDL_CODESIGN_IDENTITY\" \"$TARGET_BUILD_DIR/SDL2.framework/Versions/A\"\nfi\ncodesign --verify --deep --strict \"$TARGET_BUILD_DIR/SDL2.framework\"\n\nrm -rf build/dmg-tmp\nmkdir -p build/dmg-tmp\ncp -a \"$TARGET_BUILD_DIR/SDL2.framework\" build/dmg-tmp/\ncp ../LICENSE.txt build/dmg-tmp\ncp ../README.md build/dmg-tmp\ncp pkg-support/resources/INSTALL.md build/dmg-tmp\n\n# remove the .DS_Store files if any\nfind build/dmg-tmp -name .DS_Store -exec rm -f \"{}\" \\;\n\n# create the dmg\nhdiutil create -ov -fs HFS+ -volname SDL2 -srcfolder build/dmg-tmp build/SDL2.dmg\n\n# clean up\nrm -rf build/dmg-tmp\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		784CA3C8E1D9BE59EC283813 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28115BB54F7B90EF90124F45 /* sdl2_compat.c in Sources */,
+				A8EAE86015E4E87045445D79 /* SDL_dynapi.c in Sources */,
+				2A3C4554C033E49CEEB9F9B2 /* sdl2_compat_objc.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 53D0FDFBC50CCBDCB7FC0CBB /* SDL2 */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		350E974E62717FC3B11AE50F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1611FC297EF88A6D137AD74 /* config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				WARNING_CFLAGS = (
+					"-Wall",
+					"-Wdeclaration-after-statement",
+				);
+			};
+			name = Debug;
+		};
+		477E7F18A7DBD824001CCA12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		47F3ACB2558A2085674ECE77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1611FC297EF88A6D137AD74 /* config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEPLOYMENT_POSTPROCESSING = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				SDKROOT = macosx;
+				STRIP_STYLE = "non-global";
+				SUPPORTED_PLATFORMS = macosx;
+				WARNING_CFLAGS = (
+					"-Wall",
+					"-Wdeclaration-after-statement",
+				);
+			};
+			name = Release;
+		};
+		70E66CC7A933390D85B4113F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEFINES_MODULE = NO;
+				DYLIB_COMPATIBILITY_VERSION = 3201.0.0;
+				DYLIB_CURRENT_VERSION = 3201.76.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				FRAMEWORK_SEARCH_PATHS = "$(PROJECT_DIR)/macOS";
+				FRAMEWORK_VERSION = A;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					_THREAD_SAFE,
+					"$(CONFIG_PREPROCESSOR_DEFINITIONS)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				INFOPLIST_FILE = "Info-Framework.plist";
+				INSTALL_PATH = "@rpath";
+				MARKETING_VERSION = 2.32.76;
+				OTHER_LDFLAGS = (
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.libsdl.SDL2;
+				PRODUCT_NAME = SDL2;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		9A29AEB40259F0316F18C308 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		B0695B5C5F1FB1F19C1BA4E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEFINES_MODULE = NO;
+				DYLIB_COMPATIBILITY_VERSION = 3201.0.0;
+				DYLIB_CURRENT_VERSION = 3201.76.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				FRAMEWORK_SEARCH_PATHS = "$(PROJECT_DIR)/macOS";
+				FRAMEWORK_VERSION = A;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					_THREAD_SAFE,
+					"$(CONFIG_PREPROCESSOR_DEFINITIONS)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				INFOPLIST_FILE = "Info-Framework.plist";
+				INSTALL_PATH = "@rpath";
+				MARKETING_VERSION = 2.32.76;
+				OTHER_LDFLAGS = (
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.libsdl.SDL2;
+				PRODUCT_NAME = SDL2;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4C311550922E7733CBA7A189 /* Build configuration list for PBXProject "SDL2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				350E974E62717FC3B11AE50F /* Debug */,
+				47F3ACB2558A2085674ECE77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E1393ACBD4C470B3AD566D5 /* Build configuration list for PBXAggregateTarget "SDL2.dmg" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A29AEB40259F0316F18C308 /* Debug */,
+				477E7F18A7DBD824001CCA12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFDADB7F3666EE08A5FC11DC /* Build configuration list for PBXNativeTarget "SDL2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0695B5C5F1FB1F19C1BA4E7 /* Debug */,
+				70E66CC7A933390D85B4113F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

@@ -82,5 +82,19 @@
         "artifact": "SDL3-devel-*-VC.zip"
       }
     }
+  },
+  "dmg": {
+    "project": "Xcode/SDL2.xcodeproj",
+    "path": "Xcode/build/SDL2.dmg",
+    "target": "SDL2.dmg",
+    "build-xcconfig": "Xcode/pkg-support/build.xcconfig.in",
+    "dependencies": {
+      "SDL": {
+        "artifact": "SDL3-*.dmg",
+        "copy": {
+          "SDL3.xcframework/macos-arm64_x86_64/SDL3.framework": "Xcode/macOS/SDL3.framework"
+        }
+      }
+    }
   }
 }

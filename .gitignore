@@ -2,3 +2,11 @@ cmake-build
 build/
 build-*/
 !build-scripts/
+
+# for Xcode
+Xcode/macOS
+Xcode/build
+Xcode/build.xcconfig
+.DS_Store
+xcuserdata
+*.xcworkspace
