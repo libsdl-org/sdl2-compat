@@ -1363,6 +1363,11 @@
 #define SDL_SetWindowMousePassthrough IGNORE_THIS_VERSION_OF_SDL_SetWindowMousePassthrough
 #define SDL_WGPU_CreateSurface IGNORE_THIS_VERSION_OF_SDL_WGPU_CreateSurface
 #define SDL_WGPU_DestroySurface IGNORE_THIS_VERSION_OF_SDL_WGPU_DestroySurface
+#define SDL_SetTrayMenuOpenCallback IGNORE_THIS_VERSION_OF_SDL_SetTrayMenuOpenCallback
+#define SDL_SetTrayVisible IGNORE_THIS_VERSION_OF_SDL_SetTrayVisible
+#define SDL_GetTrayVisible IGNORE_THIS_VERSION_OF_SDL_GetTrayVisible
+#define SDL_ShowTrayMenu IGNORE_THIS_VERSION_OF_SDL_ShowTrayMenu
+#define SDL_GetTrayIconRect IGNORE_THIS_VERSION_OF_SDL_GetTrayIconRect
 
 
 #define SDL_FUNCTION_POINTER_IS_VOID_POINTER 1
@@ -6707,6 +6712,26 @@
 
 #ifdef SDL_WGPU_DestroySurface
 #undef SDL_WGPU_DestroySurface
+#endif
+
+#ifdef SDL_SetTrayMenuOpenCallback
+#undef SDL_SetTrayMenuOpenCallback
+#endif
+
+#ifdef SDL_SetTrayVisible
+#undef SDL_SetTrayVisible
+#endif
+
+#ifdef SDL_GetTrayVisible
+#undef SDL_GetTrayVisible
+#endif
+
+#ifdef SDL_ShowTrayMenu
+#undef SDL_ShowTrayMenu
+#endif
+
+#ifdef SDL_GetTrayIconRect
+#undef SDL_GetTrayIconRect
 #endif
 
 
