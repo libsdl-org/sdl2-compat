@@ -78,7 +78,7 @@ jobs:
       if: ${{ matrix.platform.linux }}
       run: |
         sudo apt-get update -y
-        sudo apt-get install -y libgl1-mesa-dev libglu1-mesa-dev
+        sudo apt-get install -y libgl1-mesa-dev libglu1-mesa-dev gnome-desktop-testing
     - name: Configure (CMake)
       run: |
         cmake -S . -B build \
@@ -86,6 +86,7 @@ jobs:
           -DSDL2COMPAT_INSTALL=TRUE \
           -DCMAKE_INSTALL_LIBDIR=lib \
           -DSDL2COMPAT_INSTALL_CPACK=TRUE \
+          -DSDL2COMPAT_INSTALL_TESTS=TRUE \
           -DCMAKE_INSTALL_PREFIX=prefix \
           -DSDL2COMPAT_WERROR=ON \
           -DCMAKE_POLICY_DEFAULT_CMP0141="NEW" \
@@ -122,6 +123,10 @@ jobs:
       if: ${{ runner.os == 'Linux' }}
       run: |
         ./build-scripts/test-versioning.sh
+    - name: Run install-time tests (CMake)
+      if: ${{ matrix.platform.linux }}
+      run: |
+        cmake/test/test_installed.sh --prefix "${{ github.workspace }}/prefix"
     - name: Verify CMake configuration files
       run: |
         cmake -S cmake/test -B cmake_config_build \
