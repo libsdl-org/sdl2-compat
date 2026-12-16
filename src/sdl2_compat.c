@@ -8823,7 +8823,7 @@ static int ApplyFullscreenMode(SDL_Window *window)
     }
 
     /* The SDL2 refresh rate is rounded off, and SDL3 checks that the mode parameters match exactly, so try to find the closest matching SDL3 mode. */
-    SDL3_GetClosestFullscreenDisplayMode(displayID, mode.w, mode.h, mode.refresh_rate, false, &mode);
+    SDL3_GetClosestFullscreenDisplayMode(displayID, mode.w, mode.h, mode.refresh_rate, true, &mode);
 
     if (mode.displayID && SDL3_SetWindowFullscreenMode(window, &mode)) {
         return 0;
@@ -8899,7 +8899,7 @@ SDL_GetClosestDisplayMode(int displayIndex, const SDL2_DisplayMode *mode, SDL2_D
         return NULL;
     }
 
-    if (SDL3_GetClosestFullscreenDisplayMode(displayID, mode->w, mode->h, (float)mode->refresh_rate, false, &closest3)) {
+    if (SDL3_GetClosestFullscreenDisplayMode(displayID, mode->w, mode->h, (float)mode->refresh_rate, true, &closest3)) {
         ret3 = &closest3;
     } else {
         /* Try the desktop mode */
