@@ -1368,6 +1368,17 @@
 #define SDL_GetTrayVisible IGNORE_THIS_VERSION_OF_SDL_GetTrayVisible
 #define SDL_ShowTrayMenu IGNORE_THIS_VERSION_OF_SDL_ShowTrayMenu
 #define SDL_GetTrayIconRect IGNORE_THIS_VERSION_OF_SDL_GetTrayIconRect
+#define SDL_Vulkan_GetVkFormatFromPixelFormat IGNORE_THIS_VERSION_OF_SDL_Vulkan_GetVkFormatFromPixelFormat
+#define SDL_Vulkan_GetPixelFormatFromVkFormat IGNORE_THIS_VERSION_OF_SDL_Vulkan_GetPixelFormatFromVkFormat
+#define SDL_CreateGPUShader2 IGNORE_THIS_VERSION_OF_SDL_CreateGPUShader2
+#define SDL_BeginGPURenderPass2 IGNORE_THIS_VERSION_OF_SDL_BeginGPURenderPass2
+#define SDL_BeginGPUOcclusionQuery IGNORE_THIS_VERSION_OF_SDL_BeginGPUOcclusionQuery
+#define SDL_EndGPUOcclusionQuery IGNORE_THIS_VERSION_OF_SDL_EndGPUOcclusionQuery
+#define SDL_BeginGPUComputePass2 IGNORE_THIS_VERSION_OF_SDL_BeginGPUComputePass2
+#define SDL_BeginGPUCopyPass2 IGNORE_THIS_VERSION_OF_SDL_BeginGPUCopyPass2
+#define SDL_GetGPUTimestampFrequency IGNORE_THIS_VERSION_OF_SDL_GetGPUTimestampFrequency
+#define SDL_CopyGPUTextureToBuffer IGNORE_THIS_VERSION_OF_SDL_CopyGPUTextureToBuffer
+#define SDL_CopyGPUBufferToTexture IGNORE_THIS_VERSION_OF_SDL_CopyGPUBufferToTexture
 
 
 #define SDL_FUNCTION_POINTER_IS_VOID_POINTER 1
@@ -6734,6 +6745,50 @@
 #undef SDL_GetTrayIconRect
 #endif
 
+#ifdef SDL_Vulkan_GetVkFormatFromPixelFormat
+#undef SDL_Vulkan_GetVkFormatFromPixelFormat
+#endif
+
+#ifdef SDL_Vulkan_GetPixelFormatFromVkFormat
+#undef SDL_Vulkan_GetPixelFormatFromVkFormat
+#endif
+
+#ifdef SDL_CreateGPUShader2
+#undef SDL_CreateGPUShader2
+#endif
+
+#ifdef SDL_BeginGPURenderPass2
+#undef SDL_BeginGPURenderPass2
+#endif
+
+#ifdef SDL_BeginGPUOcclusionQuery
+#undef SDL_BeginGPUOcclusionQuery
+#endif
+
+#ifdef SDL_EndGPUOcclusionQuery
+#undef SDL_EndGPUOcclusionQuery
+#endif
+
+#ifdef SDL_BeginGPUComputePass2
+#undef SDL_BeginGPUComputePass2
+#endif
+
+#ifdef SDL_BeginGPUCopyPass2
+#undef SDL_BeginGPUCopyPass2
+#endif
+
+#ifdef SDL_GetGPUTimestampFrequency
+#undef SDL_GetGPUTimestampFrequency
+#endif
+
+#ifdef SDL_CopyGPUTextureToBuffer
+#undef SDL_CopyGPUTextureToBuffer
+#endif
+
+#ifdef SDL_CopyGPUBufferToTexture
+#undef SDL_CopyGPUBufferToTexture
+#endif
+
 
 /* see at top.
  */
@@ -6744,88 +6799,67 @@
 #ifdef SDL_CreateThreadWithProperties
 #undef SDL_CreateThreadWithProperties
 #endif
-
 /* undefine these macros, too: redefine as SDL3_xxx, if needed.
  */
 #ifdef SDL_enabled_assert
 #undef SDL_enabled_assert
 #endif
-
 #ifdef SDL_Unsupported
 #undef SDL_Unsupported
 #endif
-
 #ifdef SDL_InvalidParamError
 #undef SDL_InvalidParamError
 #endif
-
 #ifdef SDL_AtomicIncRef
 #undef SDL_AtomicIncRef
 #endif
-
 #ifdef SDL_AtomicDecRef
 #undef SDL_AtomicDecRef
 #endif
-
 #ifdef SDL_copyp
 #undef SDL_copyp
 #endif
-
 #ifdef SDL_zero
 #undef SDL_zero
 #endif
-
 #ifdef SDL_zeroa
 #undef SDL_zeroa
 #endif
-
 #ifdef SDL_zerop
 #undef SDL_zerop
 #endif
-
 #ifdef SDL_stack_alloc
 #undef SDL_stack_alloc
 #endif
-
 #ifdef SDL_stack_free
 #undef SDL_stack_free
 #endif
-
 #ifdef SDL_iconv_utf8_locale
 #undef SDL_iconv_utf8_locale
 #endif
-
 #ifdef SDL_iconv_utf8_ucs2
 #undef SDL_iconv_utf8_ucs2
 #endif
-
 #ifdef SDL_iconv_utf8_ucs4
 #undef SDL_iconv_utf8_ucs4
 #endif
-
 #ifdef SDL_iconv_wchar_utf8
 #undef SDL_iconv_wchar_utf8
 #endif
-
 #ifdef SDL_GDKRunApp
 #undef SDL_GDKRunApp
 #endif
-
 #ifdef SDL_WinRTRunApp
 #undef SDL_WinRTRunApp
 #endif
-
 #ifdef SDL_UIKitRunApp
 #undef SDL_UIKitRunApp
 #endif
-
 #ifdef SDL_iOSSetAnimationCallback
 #undef SDL_iOSSetAnimationCallback
 #endif
-
 #ifdef SDL_iOSSetEventPump
 #undef SDL_iOSSetEventPump
 #endif
 
 #endif /* INCL_SDL3_INCLUDE_WRAPPER_H */
-
