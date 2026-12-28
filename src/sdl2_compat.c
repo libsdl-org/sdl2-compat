@@ -2591,6 +2591,10 @@ static SDL2_Event *Event3to2(const SDL_Event *event3, SDL2_Event *event2)
         event2->sensor.which = SensorID3to2(event3->sensor.which);
         event2->sensor.timestamp_us = SDL_NS_TO_US(event3->sensor.sensor_timestamp);
         break;
+    case SDL_EVENT_FINGER_CANCELED:
+        /* SDL_EVENT_FINGER_CANCELED was SDL_FINGERUP in SDL2 */
+        event2->type = SDL_EVENT_FINGER_UP;
+        SDL_FALLTHROUGH;
     case SDL_EVENT_FINGER_UP:
     case SDL_EVENT_FINGER_DOWN:
     case SDL_EVENT_FINGER_MOTION:
@@ -2894,7 +2898,6 @@ EventFilter3to2(void *userdata, SDL_Event *event3)
         case SDL_EVENT_TEXT_EDITING_CANDIDATES:
         case SDL_EVENT_MOUSE_ADDED:
         case SDL_EVENT_MOUSE_REMOVED:
-        case SDL_EVENT_FINGER_CANCELED:
         case SDL_EVENT_DROP_POSITION:
         case SDL_EVENT_AUDIO_DEVICE_FORMAT_CHANGED:
         case SDL_EVENT_PEN_PROXIMITY_IN:
@@ -2916,6 +2919,10 @@ EventFilter3to2(void *userdata, SDL_Event *event3)
             if (event3->gbutton.button >= SDL_CONTROLLER_BUTTON_MAX) {
                 return false;
             }
+            break;
+        case SDL_EVENT_FINGER_CANCELED:
+            /* SDL_EVENT_FINGER_CANCELED was SDL_FINGERUP in SDL2 */
+            event3->type = SDL_EVENT_FINGER_UP;
             break;
         default:
             break;
@@ -10656,6 +10663,9 @@ SDL_EventState(Uint32 type, int state)
 #ifdef SDL2COMPAT_HAVE_X11
             SDL3_SetX11EventHook(SDL2COMPAT_X11EventHook, NULL);
 #endif
+        } else if (type == SDL_EVENT_FINGER_UP) {
+            /* SDL_FINGERUP was split into SDL_EVENT_FINGER_UP and SDL_EVENT_FINGER_CANCELED in SDL3 */
+            SDL3_SetEventEnabled(SDL_EVENT_FINGER_CANCELED, true);
         }
         SDL3_SetEventEnabled(type, true);
     } else if (state == SDL2_DISABLE) {
@@ -10668,6 +10678,8 @@ SDL_EventState(Uint32 type, int state)
 #ifdef SDL2COMPAT_HAVE_X11
             SDL3_SetX11EventHook(NULL, NULL);
 #endif
+        } else if (type == SDL_EVENT_FINGER_UP) {
+            SDL3_SetEventEnabled(SDL_EVENT_FINGER_CANCELED, false);
         }
         SDL3_SetEventEnabled(type, false);
     }
