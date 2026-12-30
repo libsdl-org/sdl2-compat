@@ -2209,6 +2209,30 @@ static SDL_Scancode SDL2ScancodeToSDL3Scancode(SDL2_Scancode scancode)
         return SDL_SCANCODE_MEDIA_EJECT;
     case SDL2_SCANCODE_MEDIASELECT:
         return SDL_SCANCODE_MEDIA_SELECT;
+    case SDL2_SCANCODE_AC_SEARCH:
+        return SDL_SCANCODE_AC_SEARCH;
+    case SDL2_SCANCODE_AC_HOME:
+        return SDL_SCANCODE_AC_HOME;
+    case SDL2_SCANCODE_AC_BACK:
+        return SDL_SCANCODE_AC_BACK;
+    case SDL2_SCANCODE_AC_FORWARD:
+        return SDL_SCANCODE_AC_FORWARD;
+    case SDL2_SCANCODE_AC_STOP:
+        return SDL_SCANCODE_AC_STOP;
+    case SDL2_SCANCODE_AC_REFRESH:
+        return SDL_SCANCODE_AC_REFRESH;
+    case SDL2_SCANCODE_AC_BOOKMARKS:
+        return SDL_SCANCODE_AC_BOOKMARKS;
+    case SDL2_SCANCODE_SLEEP:
+        return SDL_SCANCODE_SLEEP;
+    case SDL2_SCANCODE_SOFTLEFT:
+        return SDL_SCANCODE_SOFTLEFT;
+    case SDL2_SCANCODE_SOFTRIGHT:
+        return SDL_SCANCODE_SOFTRIGHT;
+    case SDL2_SCANCODE_CALL:
+        return SDL_SCANCODE_CALL;
+    case SDL2_SCANCODE_ENDCALL:
+        return SDL_SCANCODE_ENDCALL;
     default:
         return SDL_SCANCODE_UNKNOWN;
     }
@@ -2229,6 +2253,7 @@ static SDL2_Scancode SDL3ScancodeToSDL2Scancode(SDL_Scancode scancode)
     case SDL_SCANCODE_MEDIA_NEXT_TRACK:
         return SDL2_SCANCODE_AUDIONEXT;
     case SDL_SCANCODE_MEDIA_PLAY:
+    case SDL_SCANCODE_MEDIA_PLAY_PAUSE: // SDL2 mapped play/pause to AUDIOPLAY
         return SDL2_SCANCODE_AUDIOPLAY;
     case SDL_SCANCODE_MEDIA_PREVIOUS_TRACK:
         return SDL2_SCANCODE_AUDIOPREV;
@@ -2240,13 +2265,85 @@ static SDL2_Scancode SDL3ScancodeToSDL2Scancode(SDL_Scancode scancode)
         return SDL2_SCANCODE_EJECT;
     case SDL_SCANCODE_MEDIA_SELECT:
         return SDL2_SCANCODE_MEDIASELECT;
+    case SDL_SCANCODE_AC_SEARCH:
+        return SDL2_SCANCODE_AC_SEARCH;
+    case SDL_SCANCODE_AC_HOME:
+        return SDL2_SCANCODE_AC_HOME;
+    case SDL_SCANCODE_AC_BACK:
+        return SDL2_SCANCODE_AC_BACK;
+    case SDL_SCANCODE_AC_FORWARD:
+        return SDL2_SCANCODE_AC_FORWARD;
+    case SDL_SCANCODE_AC_STOP:
+        return SDL2_SCANCODE_AC_STOP;
+    case SDL_SCANCODE_AC_REFRESH:
+        return SDL2_SCANCODE_AC_REFRESH;
+    case SDL_SCANCODE_AC_BOOKMARKS:
+        return SDL2_SCANCODE_AC_BOOKMARKS;
+    case SDL_SCANCODE_SLEEP:
+        return SDL2_SCANCODE_SLEEP;
+    case SDL_SCANCODE_SOFTLEFT:
+        return SDL2_SCANCODE_SOFTLEFT;
+    case SDL_SCANCODE_SOFTRIGHT:
+        return SDL2_SCANCODE_SOFTRIGHT;
+    case SDL_SCANCODE_CALL:
+        return SDL2_SCANCODE_CALL;
+    case SDL_SCANCODE_ENDCALL:
+        return SDL2_SCANCODE_ENDCALL;
     default:
         return SDL2_SCANCODE_UNKNOWN;
     }
 }
 
+// Scancode-derived keycodes above SDL_SCANCODE_MODE have different values in SDL2 and SDL3
+static SDL_Keycode SDL3ScancodeToSDL2Keycode(SDL_Scancode scancode)
+{
+    const SDL2_Scancode scancode2 = SDL3ScancodeToSDL2Scancode(scancode);
+    if (scancode2 == SDL2_SCANCODE_UNKNOWN) {
+        return SDLK_UNKNOWN;
+    }
+    return SDL_SCANCODE_TO_KEYCODE(scancode2);
+}
+
+static bool SDL2KeycodeMatchesSDL3Keycode(SDL_Keycode keycode)
+{
+    if (!(keycode & SDLK_SCANCODE_MASK)) {
+        // This is a Unicode value, they match
+        return true;
+    }
+    if ((keycode & ~SDLK_SCANCODE_MASK) <= SDL2_SCANCODE_MODE) {
+        // This is a scancode in the range that SDL2 and SDL3 share
+        return true;
+    }
+    return false;
+}
+
+static SDL_Keycode SDL2KeycodeToSDL3Keycode(SDL_Keycode keycode)
+{
+    SDL_Scancode scancode;
+
+    if (SDL2KeycodeMatchesSDL3Keycode(keycode)) {
+        return keycode;
+    }
+
+    // This is a high keycode that needs to be translated via scancode
+    scancode = SDL2ScancodeToSDL3Scancode((SDL2_Scancode)(keycode & ~SDLK_SCANCODE_MASK));
+    if (scancode == SDL_SCANCODE_UNKNOWN) {
+        return SDLK_UNKNOWN;
+    }
+    return SDL_SCANCODE_TO_KEYCODE(scancode);
+}
+
 static SDL_Keycode SDL3KeycodeToSDL2Keycode(SDL_Scancode scancode, SDL_Keycode keycode)
 {
+    if (!SDL2KeycodeMatchesSDL3Keycode(keycode)) {
+        SDL_Keycode keycode2 = SDL3ScancodeToSDL2Keycode((SDL_Scancode)(keycode & ~SDLK_SCANCODE_MASK));
+        if (keycode2 == SDLK_UNKNOWN) {
+            // No SDL2 equivalent, use the keycode for the physical key
+            keycode2 = SDL3ScancodeToSDL2Keycode(scancode);
+        }
+        return keycode2;
+    }
+
     /* Keys without the extended mask are passed through. */
     if (!(keycode & SDLK_EXTENDED_MASK)) {
         return keycode;
@@ -2260,7 +2357,7 @@ static SDL_Keycode SDL3KeycodeToSDL2Keycode(SDL_Scancode scancode, SDL_Keycode k
     /* Convert the scancode directly to the keycode. This matches the mapping behavior
      * of SDL2 backends unless some very esoteric key remapping is being used.
      */
-    return SDL_SCANCODE_TO_KEYCODE(scancode);
+    return SDL3ScancodeToSDL2Keycode(scancode);
 }
 
 static int GetIndexFromAudioDeviceInstance(SDL_AudioDeviceID devid, bool recording)
@@ -2624,7 +2721,7 @@ static SDL_Event *Event2to3(const SDL2_Event *event2, SDL_Event *event3)
     case SDL_EVENT_KEY_UP:
         event3->key.which = 0;
         event3->key.scancode = SDL2ScancodeToSDL3Scancode(event2->key.keysym.scancode);
-        event3->key.key = event2->key.keysym.sym;
+        event3->key.key = SDL2KeycodeToSDL3Keycode(event2->key.keysym.sym);
         event3->key.mod = event2->key.keysym.mod;
         event3->key.raw = 0;
         event3->key.down = (event2->key.state != 0);
@@ -3286,11 +3383,9 @@ SDL_GetKeyFromScancode(SDL2_Scancode scancode)
     }
 
     if (scancode <= SDL2_SCANCODE_MODE) {
-        /* Filter out extended keycodes. This matches the key mapping behavior of SDL2 backends. */
-        const SDL_Keycode keycode = SDL3_GetKeyFromScancode(SDL2ScancodeToSDL3Scancode(scancode), SDL_KMOD_NONE, true);
-        if (!(keycode & SDLK_EXTENDED_MASK)) {
-            return keycode;
-        }
+        const SDL_Scancode scancode3 = SDL2ScancodeToSDL3Scancode(scancode);
+        const SDL_Keycode keycode3 = SDL3_GetKeyFromScancode(scancode3, SDL_KMOD_NONE, true);
+        return SDL3KeycodeToSDL2Keycode(scancode3, keycode3);
     }
 
     return SDL_SCANCODE_TO_KEYCODE(scancode);
@@ -3300,7 +3395,19 @@ SDL_DECLSPEC SDL2_Scancode SDLCALL
 SDL_GetScancodeFromKey(SDL_Keycode key)
 {
     SDL_Keymod modstate = SDL_KMOD_NONE;
-    SDL_Scancode scancode = SDL3_GetScancodeFromKey(key, &modstate);
+    SDL_Scancode scancode;
+
+    if (!SDL2KeycodeMatchesSDL3Keycode(key)) {
+        // SDL2 keycodes above SDL2_SCANCODE_MODE are always derived from the scancode
+        const SDL2_Scancode scancode2 = (SDL2_Scancode)(key & ~SDLK_SCANCODE_MASK);
+        if (scancode2 < SDL2_NUM_SCANCODES) {
+            return scancode2;
+        } else {
+            return SDL2_SCANCODE_UNKNOWN;
+        }
+    }
+
+    scancode = SDL3_GetScancodeFromKey(key, &modstate);
 
     if (scancode == SDL_SCANCODE_UNKNOWN) {
         /* Keys commonly remapped to extended keycodes in SDL3.
