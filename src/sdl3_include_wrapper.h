@@ -1379,6 +1379,7 @@
 #define SDL_GetGPUTimestampFrequency IGNORE_THIS_VERSION_OF_SDL_GetGPUTimestampFrequency
 #define SDL_CopyGPUTextureToBuffer IGNORE_THIS_VERSION_OF_SDL_CopyGPUTextureToBuffer
 #define SDL_CopyGPUBufferToTexture IGNORE_THIS_VERSION_OF_SDL_CopyGPUBufferToTexture
+#define SDL_GetGPURenderState IGNORE_THIS_VERSION_OF_SDL_GetGPURenderState
 
 
 #define SDL_FUNCTION_POINTER_IS_VOID_POINTER 1
@@ -6787,6 +6788,10 @@
 
 #ifdef SDL_CopyGPUBufferToTexture
 #undef SDL_CopyGPUBufferToTexture
+#endif
+
+#ifdef SDL_GetGPURenderState
+#undef SDL_GetGPURenderState
 #endif
 
 
